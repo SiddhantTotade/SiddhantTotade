@@ -7,8 +7,6 @@
   <img alt="Sanji and Zoro GIF" width="350" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWs2MHludGgyZTluNWhtdmtkMmdtcGwwaDRqcXd1ZTU4bnk0bWIzcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/LJMPfwHLEljwY/giphy.gif" />
 </div>
 
-[![GitHubCard](https://githubcard.com/SiddhantTotade.svg?d=<design-id>)](https://githubcard.com/SiddhantTotade/card?utm_source=github&utm_medium=readme)
-
 ## About Me &nbsp; <img src="https://user-images.githubusercontent.com/80762775/188285964-2e1367a0-36eb-468a-8687-46e9e2a00d14.png" height="50">
 
 * Coder and Full Stack Web Developer. &nbsp; <img src="https://user-images.githubusercontent.com/80762775/188285271-b8210d6f-5b66-45a8-9290-14d091d8180c.png" height="25">
