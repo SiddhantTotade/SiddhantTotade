@@ -15,4 +15,4 @@
 
 * Code, Coffee, Chess and Music
 
-buy_me_a_coffee: SiddhantTotade
+[![Buy Me A Pizza](https://shields.io)](https://www.buymeacoffee.com/siddhanttotade)
