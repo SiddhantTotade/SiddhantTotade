@@ -14,9 +14,3 @@
 * Loves to work on new ideas and projects
 
 * Code, Coffee, Chess and Music
-
-[![Buy Me A Pizza](https://shields.io)](https://www.buymeacoffee.com/siddhanttotade)
-
-<a href="https://buymeacoffee.com" target="_blank">
-  <img src="https://buymeacoffee.com" alt="Buy Me A Coffee" height="45" width="162">
-</a>
