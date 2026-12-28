@@ -2,6 +2,9 @@
 <!-- ## Tech Stack -->
 <!-- <img width="100%" align="center" src="https://skillicons.dev/icons?i=cpp,python,django,go,js,ts,react,redux,docker,kubernetes,ansible,postgresql,mysql,sqlite" height="70"/> -->
 
+<img align="right" alt="Typing Fast GIF" width="350" src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*4OBe7HfOtHQxkPjcZCMKxQ.gif" />
+
+
 ## About Me &nbsp; <img src="https://user-images.githubusercontent.com/80762775/188285964-2e1367a0-36eb-468a-8687-46e9e2a00d14.png" height="50">
 
 * Coder and Full Stack Web Developer. &nbsp; <img src="https://user-images.githubusercontent.com/80762775/188285271-b8210d6f-5b66-45a8-9290-14d091d8180c.png" height="25">
