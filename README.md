@@ -4,7 +4,7 @@
 
 
 <div align="center">
-  <img alt="Sanji and Zoro GIF" width="350" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWs2MHludGgyZTluNWhtdmtkMmdtcGwwaDRqcXd1ZTU4bnk0bWIzcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/LJMPfwHLEljwY/giphy.gif" />
+  <img alt="Sanji and Zoro GIF" width="250" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWs2MHludGgyZTluNWhtdmtkMmdtcGwwaDRqcXd1ZTU4bnk0bWIzcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/LJMPfwHLEljwY/giphy.gif" />
 </div>
 
 ## About Me &nbsp; <img src="https://user-images.githubusercontent.com/80762775/188285964-2e1367a0-36eb-468a-8687-46e9e2a00d14.png" height="50">
