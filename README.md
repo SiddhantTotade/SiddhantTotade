@@ -15,4 +15,4 @@
 
 * Code, Coffee, Chess and Music
 
-[![Buy me a pizza](https://github.com/SiddhantTotade/SiddhantTotade/blob/12c6c9c921c63ac65b738124095635ac54774d63/buymeashawarma.svg)](https://buymeacoffee.com)
+[![Buy me a pizza](buymeashawarma.svg)](https://buymeacoffee.com)
