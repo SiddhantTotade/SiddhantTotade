@@ -15,5 +15,4 @@
 
 * Code, Coffee, Chess and Music
 
-<a href="https://www.buymeacoffee.com/siddhanttotade">
-  <img src="https://img.buymeacoffee.com/button-api/?text=Buy me a pizza&emoji=🍕&slug=siddhanttotade&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff"/></a>
+[![Buy me a pizza](https://github.com/SiddhantTotade/SiddhantTotade/blob/12c6c9c921c63ac65b738124095635ac54774d63/buymeashawarma.svg)](https://buymeacoffee.com)
